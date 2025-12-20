@@ -4,9 +4,9 @@
 
 **Dosen:** Agung Nugroho
 
-**Nama:** Zaenal Maulana Rizki
+**Nama:** Fajar Fawwaz Atallah
 
-**NIM:** 312410332
+**NIM:** 312410357
 
 ---
 
